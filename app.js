@@ -8,7 +8,7 @@ app.get('/', (req, res) => {
 
 // Route  santé
 app.get('/health', (req, res) => {
-  res.status(200).send('KO');
+  res.status(200).send('OK');
 });
 
 // Exporter l'application pour les tests
